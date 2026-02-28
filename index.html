@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raj Dev Web | Creative Web Developer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb,#a6c1ee);
+background-size:400% 400%;
+animation:bgMove 12s ease infinite;
+color:#222;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:white;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+header h1{
+color:#ff4e50;
+}
+
+nav a{
+margin-left:20px;
+text-decoration:none;
+color:#333;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ff4e50;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+animation:fadeIn 2s ease;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(30px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+.hero h2{
+font-size:50px;
+color:#ff4e50;
+}
+
+.hero p{
+margin-top:15px;
+max-width:650px;
+}
+
+.hero img{
+width:340px;
+border-radius:20px;
+margin-top:25px;
+animation:float 4s ease-in-out infinite;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-20px);}
+100%{transform:translateY(0);}
+}
+
+.btn{
+margin-top:25px;
+padding:12px 35px;
+background:#ff4e50;
+color:white;
+border:none;
+border-radius:30px;
+cursor:pointer;
+text-decoration:none;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#e63e40;
+transform:scale(1.05);
+}
+
+section{
+padding:80px 10%;
+background:white;
+margin:40px 5%;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+color:#ff4e50;
+}
+
+.skills .skill{
+margin-bottom:20px;
+font-weight:500;
+}
+
+.bar{
+height:8px;
+background:#ddd;
+border-radius:10px;
+margin-top:5px;
+}
+
+.fill{
+height:100%;
+background:linear-gradient(90deg,#ff4e50,#fc913a);
+border-radius:10px;
+}
+
+.contact form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+}
+
+.contact input,.contact textarea{
+margin-bottom:15px;
+padding:12px;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+.contact button{
+padding:12px;
+background:#ff4e50;
+color:white;
+border:none;
+border-radius:30px;
+cursor:pointer;
+}
+
+.thankyou{
+display:none;
+text-align:center;
+color:green;
+margin-top:15px;
+font-weight:600;
+}
+
+.social-icons{
+text-align:center;
+margin-top:20px;
+font-size:28px;
+}
+
+.social-icons a{
+margin:0 15px;
+color:#ff4e50;
+}
+
+footer{
+text-align:center;
+padding:30px;
+}
+
+.whatsapp-float{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px;
+border-radius:50%;
+font-size:24px;
+text-decoration:none;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+@media(max-width:768px){
+.hero h2{font-size:32px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Raj Dev Web</h1>
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>Hi, I'm Raj 👋</h2>
+<p>Creative Web Developer from Goa (Quepem) with 2+ years experience building modern and business-focused websites.</p>
+
+<!-- NEW WORKING CODING IMAGE -->
+<img src="https://cdn.pixabay.com/photo/2016/11/29/09/32/code-1869236_1280.jpg" alt="Coding Image">
+
+<a href="#contact" class="btn">Hire Me</a>
+</section>
+
+<section id="about">
+<h2 class="section-title">About Me</h2>
+<p style="text-align:center;max-width:700px;margin:auto;">
+I design modern, animated and high-performing websites.
+My focus is on user-friendly UI, smooth animations and strong digital branding.
+I help businesses grow online with powerful web solutions.
+</p>
+</section>
+
+<section id="skills" class="skills">
+<h2 class="section-title">My Skills</h2>
+
+<div class="skill">HTML - 95%
+<div class="bar"><div class="fill" style="width:95%"></div></div></div>
+
+<div class="skill">CSS - 90%
+<div class="bar"><div class="fill" style="width:90%"></div></div></div>
+
+<div class="skill">JavaScript - 85%
+<div class="bar"><div class="fill" style="width:85%"></div></div></div>
+
+<div class="skill">Responsive Design - 92%
+<div class="bar"><div class="fill" style="width:92%"></div></div></div>
+
+</section>
+
+<section id="contact" class="contact">
+<h2 class="section-title">Contact Me</h2>
+
+<form action="https://formsubmit.co/theraj123474@gmail.com" method="POST" onsubmit="showThankYou()">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_subject" value="New Message from Raj Dev Website">
+<input type="hidden" name="_template" value="table">
+
+<input type="text" name="name" placeholder="Your Name" required>
+<input type="email" name="email" placeholder="Your Email" required>
+<textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+
+<button type="submit">Send Message</button>
+</form>
+
+<div class="thankyou" id="thanksMsg">
+✅ Thank you! Your message has been sent successfully.
+</div>
+
+<div class="social-icons">
+<a href="https://instagram.com/vx_raj_" target="_blank">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a href="https://wa.me/919307401228" target="_blank">
+<i class="fab fa-whatsapp"></i>
+</a>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Raj Dev Web | All Rights Reserved</p>
+<p>WhatsApp: 9307401228</p>
+</footer>
+
+<a href="https://wa.me/919307401228" target="_blank" class="whatsapp-float">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+function showThankYou(){
+document.getElementById("thanksMsg").style.display="block";
+}
+</script>
+
+</body>
+</html>
